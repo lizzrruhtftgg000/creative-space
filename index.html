@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: #f0eaff;
+  margin: 20px;
+  color: #333;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #7045a0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.bento {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  grid-auto-rows: 130px;
+}
+
+.big {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+.bento div {
+  background: #cdb5ed;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .bento {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 350px) {
+  .bento {
+    grid-template-columns: 1fr;
+  }
+
+  .big, .wide {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h1>My Creative Website</h1>
+<p style="text-align:center">
+  Привет. Это мой первый сайт с CSS Grid.
+</p>
+
+<h2>Мои интересы</h2>
+
+<div class="grid">
+  <div class="card">
+    <h3>🎨 Дизайн</h3>
+    <p>Мне нравится создавать красивые вещи</p>
+  </div>
+
+  <div class="card">
+    <h3>🎵 Музыка</h3>
+    <p>Музыка помогает мне отдыхать</p>
+  </div>
+
+  <div class="card">
+    <h3>📸 Фото</h3>
+    <p>Люблю фотографировать</p>
+  </div>
+
+  <div class="card">
+    <h3>💻 айти</h3>
+    <p>Изучаю создание сайтов</p>
+  </div>
+</div>
+
+<h2>Моя Bento Grid сетка</h2>
+
+<div class="bento">
+  <div class="big">
+    <h3>🌸 Мой мир</h3>
+    <p>Большая карточка на 2 колонки и 2 ряда.</p>
+  </div>
+
+  <div>
+    <h3>⭐ Мечты</h3>
+  </div>
+
+  <div>
+    <h3>💜 Любовь</h3>
+  </div>
+
+  <div class="wide">
+    <h3>✨ Мои идеи</h3>
+  </div>
+
+  <div>
+    <h3>🌷 Красота</h3>
+  </div>
+</div>
+
+<h2>О сайте</h2>
+<p style="text-align:center">
+  Этот сайт я создала с помощью HTML и CSS.
+  Я использовала CSS Grid, repeat(), minmax()
+  и span для создания сеток.
+</p>
+
+</body>
+</html>
